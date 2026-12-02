@@ -1,0 +1,45 @@
+{
+  "files": 928,
+  "unique_images": 491,
+  "per_class": {
+    "AHB": {
+      "files": 233,
+      "unique": 233
+    },
+    "HMI": {
+      "files": 172,
+      "unique": 86
+    },
+    "MI": {
+      "files": 239,
+      "unique": 30
+    },
+    "Normal": {
+      "files": 284,
+      "unique": 142
+    }
+  },
+  "copies_per_image": {
+    "1": 233,
+    "2": 228,
+    "7": 1,
+    "8": 29
+  },
+  "notebook_split_test_images_also_in_train": {
+    "mean": 0.66,
+    "min": 0.529,
+    "max": 0.8
+  },
+  "id_groups": 311,
+  "id_groups_with_several_classes": 62,
+  "panel_not_found": 0,
+  "ink_ratio_min_max": [
+    0.0201,
+    0.0572
+  ],
+  "trace_extent_min": 0.9468,
+  "shortcut_probe_balanced_accuracy": {
+    "chance": 0.25,
+    "header_only": 0.287
+  }
+}

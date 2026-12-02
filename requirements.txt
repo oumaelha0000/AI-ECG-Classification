@@ -1,10 +1,4 @@
-
-tensorflow>=2.10.0
-gradio>=4.0.0
-opencv-python-headless
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-Pillow
+tensorflow>=2.18,<2.23
+gradio>=6.0,<7
+opencv-python-headless>=4.10
+numpy>=2.0
